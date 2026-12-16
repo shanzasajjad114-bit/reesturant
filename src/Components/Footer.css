@@ -1,0 +1,54 @@
+
+.restaurant-footer {
+  background: #171717;
+  color: white;
+  padding: 65px 0 0;
+}
+
+.restaurant-footer h3 {
+  color: #d58b36;
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+
+.restaurant-footer h4 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.restaurant-footer p {
+  color: #aaa;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.restaurant-footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.restaurant-footer ul li {
+  margin: 12px 0;
+}
+
+.restaurant-footer ul a {
+  color: #aaa;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.restaurant-footer ul a:hover {
+  color: #d58b36;
+  padding-left: 5px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #ffffff20;
+  text-align: center;
+  margin-top: 35px;
+  padding: 20px 0 5px;
+}
+
+.footer-bottom p {
+  margin: 0;
+}

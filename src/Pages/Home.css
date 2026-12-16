@@ -1,0 +1,146 @@
+
+.hero-section {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, #000c, #0006),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600")
+    center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 650px;
+  animation: slideUp 1s ease;
+}
+
+.hero-content > span {
+  color: #e5a34d;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.hero-content h1 {
+  font-size: clamp(45px, 7vw, 75px);
+  font-weight: 800;
+  margin: 20px 0;
+}
+
+.hero-content h1 span {
+  color: #e5a34d;
+}
+
+.hero-content p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #eee;
+  margin-bottom: 30px;
+}
+
+.home-about {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.home-about-img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: 0.5s;
+}
+
+.home-about-img:hover {
+  transform: scale(1.02);
+}
+
+.home-about h2,
+.special-section h2 {
+  font-size: 42px;
+  margin: 18px 0;
+}
+
+.home-about p {
+  line-height: 1.9;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.special-section {
+  background: #fffaf2;
+  padding: 90px 0;
+}
+
+.dish-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px #00000012;
+  transition: 0.4s;
+  text-align: left;
+}
+
+.dish-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 15px 35px #00000020;
+}
+
+.dish-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.dish-info {
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dish-info h4 {
+  font-size: 21px;
+}
+
+.dish-info h5 {
+  color: #d58b36;
+}
+
+.home-cta {
+  background: #171717;
+  padding: 85px 15px;
+  color: white;
+}
+
+.home-cta h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.home-cta p {
+  color: #ccc;
+  margin-bottom: 25px;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width: 768px) {
+  .hero-section {
+    min-height: 520px;
+  }
+
+  .home-about h2,
+  .special-section h2 {
+    font-size: 32px;
+  }
+}
