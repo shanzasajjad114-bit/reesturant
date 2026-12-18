@@ -9,8 +9,9 @@ import About from "./Pages/About";
 import Menu from "./Pages/Menu";
 import Gallery from "./Pages/Gallery";
 import Contact from "./Pages/Contact";
-
-import "./App.css";
+import "./Components/Navbar.css";
+import "./Components/Footer.css";
+import "./App.css"
 
 function App() {
   return (
